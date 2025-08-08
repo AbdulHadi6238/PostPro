@@ -14,7 +14,7 @@ app.add_middleware(
 )
 
 # Configure Gemini
-genai.configure(api_key=os.getenv("AIzaSyA-xAa2spCpxMhEc4VmRYb6agCXGVESAts"))
+genai.configure(api_key=os.getenv(""))
 
 @app.post("/generate")
 async def generate_post(data: Request):
